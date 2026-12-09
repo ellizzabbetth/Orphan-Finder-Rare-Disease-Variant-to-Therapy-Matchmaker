@@ -1,0 +1,6 @@
+gene,variant,score,components,rationale
+CFTR,rs113993960,5,sig=3;pheno=1;rarity=1,ClinVar: Pathogenic; matches ['cystic fibrosis']; rare allele (<1%)
+LRRK2,rs34637584,5,sig=3;pheno=1;rarity=1,ClinVar: Pathogenic/Likely pathogenic; risk factor; matches ['parkinson']; rare allele (<1%)
+TTR,rs76992529,5,sig=3;pheno=1;rarity=1,ClinVar: Pathogenic/Likely pathogenic; matches ['amyloidosis']; rare allele (<1%)
+F2,rs1799963,4,sig=3;pheno=1;rarity=0,"ClinVar: Pathogenic/Likely pathogenic/Pathogenic, low penetrance/Established risk allele; risk factor; matches ['thrombophilia']; not rare or no frequency data"
+SERPINA1,rs28929474,2,sig=2;pheno=0;rarity=0,ClinVar: Likely pathogenic; matches none; not rare or no frequency data
